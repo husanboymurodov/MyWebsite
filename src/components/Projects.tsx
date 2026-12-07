@@ -1,71 +1,42 @@
 const projects = [
   {
     name: 'AI Sales DR',
-    description: 'An AI-powered lead generation web app that helps revenue teams turn inbound interest into qualified, booked meetings.',
-    details: [
-      'Built a full-stack app with a separate frontend and backend service, backed by Supabase.',
-      'Integrated Groq LLMs for AI-driven lead qualification and Gmail for outreach emails.',
-      'Containerized both services with Docker and deployed them to Google Cloud Run.'
-    ],
-    tags: ['Next.js', 'Supabase', 'Groq', 'Docker', 'Google Cloud Run'],
+    description: 'Lead qualification web app powered by LLMs.',
     links: [
-      { url: 'https://ai-sales-dr-frontend-745483922277.asia-southeast1.run.app', label: 'Live App' }
-    ]
+      { url: 'https://ai-sales-dr-frontend-745483922277.asia-southeast1.run.app', label: 'Live App' },
+    ],
+  },
+  {
+    name: 'OrderSmart',
+    description: 'Delivery delay prediction web app.',
+    links: [
+      { url: 'https://huggingface.co/spaces/husanboymurodov/delivery-predictor/tree/main', label: 'Code' },
+      { url: 'https://husanboymurodov-delivery-predictor.hf.space/', label: 'Live Demo' },
+    ],
+  },
+  {
+    name: 'Customer Churn Predictor',
+    description: 'Churn risk classifier for imbalanced datasets.',
+    links: [
+      { url: 'https://huggingface.co/spaces/husanboymurodov/customer-churn-predictor/tree/main', label: 'Code' },
+      { url: 'https://husanboymurodov-customer-churn-predictor.hf.space/', label: 'Live Demo' },
+    ],
   },
   {
     name: 'Instagram Viewer & Blocker',
-    description: 'Firefox extension to view any Instagram profile and block any account — even ones that have already blocked you.',
-    details: [],
-    tags: [],
+    description: 'Privacy-focused Chrome and Firefox extension.',
     links: [
       { url: 'https://github.com/husanboymurodov/instagram-viewer-blocker', label: 'GitHub' },
       { url: 'https://addons.mozilla.org/addon/instagram-viewer-blocker/', label: 'Firefox' },
-    ]
+    ],
   },
   {
-    name: 'FitHub – Full-Stack Fitness Tracker',
-    description: 'A comprehensive health and wellness platform designed to help users track workouts, plan nutrition, and monitor long-term progress.',
-    details: [
-      'Developed a robust MVC application using Express.js and MongoDB.',
-      'Integrated Chart.js to visualize fitness trends and progress metrics.',
-      'Leveraged TheMealDB API to enable real-time meal discovery.',
-      'Implemented secure session-based authentication using bcrypt.',
-      'Containerized with Docker and established automated CI/CD via Google Cloud Build.'
-    ],
-    tags: ['Node.js', 'MongoDB', 'Bootstrap 5', 'Chart.js', 'Docker', 'Google Cloud Run'],
+    name: 'FitHub',
+    description: 'Health tracking web app with analytics.',
     links: [
       { url: 'https://github.com/husanboymurodov/FitHub', label: 'GitHub' },
-      { url: 'https://fithub-app-745483922277.asia-southeast1.run.app', label: 'Live App' }
-    ]
-  },
-  {
-    name: 'OrderSmart – ML Delivery Predictor',
-    description: 'A machine learning-powered predictive analytics dashboard that forecasts food delivery performance based on environmental and logistical factors.',
-    details: [
-      'Engineered and trained an XGBoost model to predict delivery delays.',
-      'Analyzed weather conditions, traffic levels, and distance to optimize outcomes.',
-      'Built a responsive, user-friendly interface using Gradio for real-time predictions.',
-      'Generated historical performance infographics using Pandas and Matplotlib.',
-      'Deployed the model and interface to Hugging Face Spaces for public access.'
+      { url: 'https://fithub-app-745483922277.asia-southeast1.run.app/', label: 'Live App' },
     ],
-    tags: ['Python', 'XGBoost', 'Scikit-learn', 'Pandas', 'Gradio', 'Hugging Face'],
-    links: [
-      { url: 'https://huggingface.co/spaces/husanboymurodov/delivery-predictor/tree/main', label: 'HF Code' },
-      { url: 'https://husanboymurodov-delivery-predictor.hf.space/', label: 'Live App' }
-    ]
-  },
-  {
-    name: 'Customer Churn Prediction Model',
-    description: 'Built a classification model to identify at-risk telecom customers and support retention analysis.',
-    details: [
-      'Cleaned and prepared large-scale datasets before model training.',
-      'Trained and evaluated Logistic Regression and XGBoost classification models.',
-    ],
-    tags: ['Python', 'Classification', 'XGBoost', 'Data Cleaning'],
-    links: [
-      { url: 'https://huggingface.co/spaces/husanboymurodov/customer-churn-predictor/tree/main', label: 'HF Code' },
-      { url: 'https://husanboymurodov-customer-churn-predictor.hf.space/', label: 'Live App' }
-    ]
   },
 ]
 

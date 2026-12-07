@@ -23,40 +23,36 @@ const press = [
 
 const experience = [
   {
-    role: 'Software Engineer Intern',
+    role: 'Full-Stack Developer',
     company: 'Artiselite Sdn. Bhd.',
     companyUrl: 'https://www.artiselite.net/',
     location: 'Kuala Lumpur, Malaysia',
     dates: 'May 2026 - Present',
     points: [
-      'Replaced a 264 MB Excel workflow with a production-grade asset integrity platform for Corroserv and enterprise oil & gas clients (Django Ninja, PostgreSQL, Celery/Redis, SvelteKit).',
-      'Robust Data Ingestion & Export: Built resilient ETL pipelines handling complex, 35-column anomaly spreadsheets and multi-photo uploads, featuring automatic schema resolution, cell-anchored Excel photo exports, and universal in-app document previews.',
-      'Automated QA/QC Inspections: Created a multi-cycle post-repair inspection engine that automates pass/fail grading across 5 core composite parameters (surface profile, DFT, hardness, etc.), complete with automated summary reports and QR-verifiable warranty certificates.',
-      'ITSM & Enterprise Integrations: Developed six core ITSM modules using FastAPI and SvelteKit with SLA tracking, while modernizing ERP procurement, general ledger accounting, and JasperReports PDF generation.',
-      'DevOps & Reliability: Automated zero-downtime Docker deployments to AWS (EC2/ECR) via GitHub Actions, establishing full test suites (800+ pytests and vitests) that eliminated regression downtime.',
+      'Worked on various projects, delivering full-stack platforms to clients. Handled document management and ensured seamless integration across respective platforms.',
+      'Developed IT Service Management (ITSM) modules and integrated them into both the frontend and backend of the website using tools like FastAPI and SvelteKit.',
+      'For deployment and DevOps - Docker YAML files, AWS CLI, and Antigravity CLI have been my friends.',
     ],
   },
   {
-    role: 'Software Engineer Intern',
+    role: 'Full-Stack Developer',
     company: 'AI Sales Dr Pte. Ltd.',
     companyUrl: 'https://ai-sales-dr.co/',
     location: 'Kuala Lumpur, Malaysia',
     dates: 'Feb 2026 - May 2026',
     points: [
-      'Owned the full-stack TypeScript/Next.js, Python/FastAPI, and Supabase/PostgreSQL codebase',
-      'Assisted in optimizing n8n automation workflows',
+      'Owned the full-stack TypeScript/Next.js, Python/FastAPI, and Supabase/PostgreSQL codebase; integrated Groq LLMs for automated inbound lead qualification and pipeline processing.',
+      'Built and optimized multi-step n8n automation workflows; containerized and deployed backend infrastructure on GCP Cloud Run using Docker.',
     ],
   },
   {
-    role: 'Information Technology Intern',
+    role: 'Frontend Developer',
     company: 'British Management University',
     companyUrl: 'https://www.bmu-edu.uz/',
     location: 'Tashkent, Uzbekistan',
     dates: 'Mar 2022 - Jul 2022',
     points: [
-      'Improved and maintained the university website using WordPress',
-      'Volunteered at administrative meetings on IT and communications',
-      'Helped faculty with printers, laptops, and other multimedia devices',
+      'Improved, updated and maintained university website using WordPress, volunteered at administrative meetings on IT and communications, and helped teachers use printers, laptops, and other multimedia devices.',
     ],
   },
 ]
@@ -87,11 +83,7 @@ function App() {
 
               <div className="section-copy" style={{ maxWidth: '800px', marginBottom: '2.5rem' }}>
                 <p>
-                  Full-stack software engineer building production systems in Python (Django Ninja, FastAPI)
-                  and TypeScript (SvelteKit, Next.js) on PostgreSQL. Shipped an asset-integrity platform for
-                  oil &amp; gas clients that replaced a 264 MB Excel workflow, with Celery/Redis background jobs,
-                  multi-tenant architecture, 800+ automated tests, and zero-downtime Docker deployments to
-                  AWS and GCP.
+                  Full-stack developer working across front-end, back-end, databases and devops using Docker, GCP and AWS.
                 </p>
               </div>
 
@@ -148,29 +140,10 @@ function App() {
               </div>
               <div className="education-card">
                 <div className="education-card-header">
-                  <h4>Bachelor of Computer Science, Information Systems</h4>
-                  <span>2022 - 2026</span>
+                  <h4>Bachelor of Computer Science (Information Systems)</h4>
                 </div>
                 <ul>
                   <li>CGPA: 3.39</li>
-                  <li>Extracurriculars: Gold Medalist, 2025 MIQ Taekwondo Championship, Lightweight 18-35</li>
-                </ul>
-              </div>
-            </div>
-
-            {/* BMU */}
-            <div className="education-item section-grid" style={{ marginTop: '2rem' }}>
-              <div>
-                <h3><a href="https://www.bmu-edu.uz/" target="_blank" rel="noopener noreferrer" className="inst-link">British Management University</a></h3>
-              </div>
-              <div className="education-card">
-                <div className="education-card-header">
-                  <h4>Foundation Diploma, Business</h4>
-                  <span>2021 - 2022</span>
-                </div>
-                <ul>
-                  <li>CGPA: 3.85 — Silver stipend awarded for Academic Merit</li>
-                  <li>Extracurriculars: Toastmasters club public speaker</li>
                 </ul>
               </div>
             </div>
@@ -182,12 +155,10 @@ function App() {
               </div>
               <div className="education-card">
                 <div className="education-card-header">
-                  <h4>High School Diploma, AS & A Levels</h4>
-                  <span>2019 - 2021</span>
+                  <h4>High School Diploma (Silver Medal), AS &amp; A Levels</h4>
                 </div>
                 <ul>
-                  <li>Studied STEAM curriculum. Enjoyed Math, History and Literature</li>
-                  <li>A Levels: Mathematics, Physics and Computer Science</li>
+                  <li>Mathematics, Physics, Computer Science</li>
                 </ul>
               </div>
             </div>
