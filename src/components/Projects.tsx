@@ -1,5 +1,13 @@
 const projects = [
   {
+    name: 'HujjatQidiruv',
+    description: 'Semantic search web app for Uzbek PDF documents built with Django and multilingual embeddings.',
+    links: [
+      { url: 'https://github.com/husanboymurodov/hujjat-qidiruv', label: 'GitHub' },
+      { url: 'https://hujjat-qidiruv-p24olx43ea-as.a.run.app', label: 'Live App' },
+    ],
+  },
+  {
     name: 'AI Sales DR',
     description: 'Lead qualification web app powered by LLMs.',
     links: [
