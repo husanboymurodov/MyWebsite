@@ -148,6 +148,23 @@ function App() {
               </div>
             </div>
 
+            {/* BMU */}
+            <div className="education-item section-grid" style={{ marginTop: '2rem' }}>
+              <div>
+                <h3><a href="https://www.bmu-edu.uz/" target="_blank" rel="noopener noreferrer" className="inst-link">British Management University</a></h3>
+              </div>
+              <div className="education-card">
+                <div className="education-card-header">
+                  <h4>Foundation Diploma, Business</h4>
+                  <span>2021 - 2022</span>
+                </div>
+                <ul>
+                  <li>CGPA: 3.85 — Silver stipend awarded for Academic Merit</li>
+                  <li>Extracurriculars: Toastmasters club public speaker</li>
+                </ul>
+              </div>
+            </div>
+
             {/* Presidential School */}
             <div className="education-item section-grid" style={{ marginTop: '2rem' }}>
               <div>
